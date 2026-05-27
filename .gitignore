@@ -1,0 +1,56 @@
+# ── Laravel core ──────────────────────────────────────────────────────────────
+/vendor/
+/node_modules/
+
+# ── Environment & secrets (NEVER commit these) ────────────────────────────────
+.env
+.env.backup
+.env.production
+/auth.json
+/storage/*.key
+
+# ── Build artifacts ───────────────────────────────────────────────────────────
+/public/build/
+/public/hot
+/public/fonts-manifest.dev.json
+
+# ── Database (SQLite files contain local data) ────────────────────────────────
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+/database/database.sqlite
+
+# ── Storage & cache ───────────────────────────────────────────────────────────
+/storage/app/public
+/storage/pail/
+/bootstrap/cache/*.php
+
+# ── Testing ───────────────────────────────────────────────────────────────────
+.phpunit.result.cache
+/.phpunit.cache/
+
+# ── IDE & OS files ────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.cursor/
+.nova/
+.zed/
+/.codex/
+.phpactor.json
+_ide_helper.php
+_ide_helper_models.php
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+*.log
+
+# AI assistant internal files
+/.claude/
+/boost.json
+/.mcp.json
+CLAUDE.md
